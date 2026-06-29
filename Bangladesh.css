@@ -1,0 +1,194 @@
+
+
+body{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    background-color: rgb(202, 177, 231);
+    
+}
+/* Header Start*/
+header{
+    width: 100%;
+    background-color: rgb(34, 32, 32);
+    color: antiquewhite;
+}
+
+.logo{
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    display: inline-block;
+    float: left;
+    margin-top: 20px;
+     padding-left: 30px;
+}
+
+.hed{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1px;
+    
+  
+    
+}
+
+.hed ul{
+    list-style: none;
+    
+    position: relative;
+    transform: translateX(130px);
+}
+
+.hed ul li{
+    background-color: rgb(27, 24, 24);
+    width: 170px;
+    border: solid 1px white;
+    text-align: center;
+    float: left;
+    color: aliceblue;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+    position: relative;
+    line-height: 50px;
+    height: 50px;
+    
+}
+
+.hed ul li a{ 
+     text-decoration: none;
+     color: white;
+     text-align: center;
+     justify-content: center;
+     align-items: center;
+}
+
+.hed ul li:hover{
+    background-color: brown;
+}
+
+.hed ul ul{
+    display: none;
+}
+
+.hed ul li:hover > ul{
+    display: block;
+    position: relative;
+    right: 169px;
+    
+}
+
+.hed ul li:hover{
+    transition: all 0.5s ease-in;
+}
+/* Header End*/
+
+footer{
+    position: absolute;
+    bottom: 0;
+    color: aliceblue;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    background-color: rgb(34, 32, 32);
+    width: 100%;
+    
+}
+
+.d2{
+    width: 600px;
+    font-size: 15px;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.d2 p{
+    position: relative;
+    top: -20px;
+}
+  
+.d3{
+    font-size: 30px;
+    position: relative;
+    top: -10px;
+}
+
+.d3 i{
+    padding: 0 20px;
+}
+
+.d4{
+    width: 100%;
+     height: 40px;
+     background-color: black;
+     line-height: 40px;
+}
+
+.d3 i:nth-child(1):hover{
+    color: rgb(49, 49, 230);
+    
+}
+.d3 i:nth-child(2):hover{
+    color: brown;
+}
+
+.d3 i:nth-child(3):hover{
+    color: blueviolet;
+}
+
+.d3 i:nth-child(4):hover{
+    color: red;
+}
+
+/*Form Start*/
+.form1{
+    background-color: crimson;
+    text-align: center;
+    font-size: 40px;
+    width: fit-content;
+    height: fit-content;
+    margin: 10px auto;
+    color: white;
+    padding: 20px 80px;
+   border-radius: 5%;
+    margin-top: 30px;
+    box-shadow: 3px 3px 8px rgb(80, 49, 64);
+    font-family: Arial, Helvetica, sans-serif;
+    transform: translateY(-10px);
+
+}
+
+.form1 input{
+    padding: 5px 50px;
+    border-color: crimson;
+    border-radius: 50px;
+
+}
+.form1 input:hover{
+    background-color: aqua;
+}
+
+.log{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 0;
+    margin-bottom: 0;
+    font-weight: bold;
+    color: rgb(224, 126, 219);
+    
+}
+.log p:hover{
+    opacity: 1;
+}
+
+/*Fprm End*/
+
+/*Mobile View*/
+@media(max-width: 768px;){ 
+    
+}
+    
+
